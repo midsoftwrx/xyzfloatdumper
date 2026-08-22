@@ -1,16 +1,1 @@
-[2026-08-21 13:03:21] [INFO] =============================================
-[2026-08-21 13:03:21] [INFO] Scanner starting.
-[2026-08-21 13:03:38] [INFO] Attempting to attach to PID 8616
-[2026-08-21 13:03:38] [INFO] Located process: cstrike_win64.exe
-[2026-08-21 13:03:38] [INFO] Successfully attached to cstrike_win64.exe (PID 8616)
-[2026-08-21 13:03:38] [INFO] Process handle: 0xb4
-[2026-08-21 13:03:38] [INFO] Starting initial memory scan...
-[2026-08-21 13:04:20] [INFO] Initial scan complete. Regions=4648, readable=2779, failed=0, candidates=238917823
-[2026-08-21 19:40:52] [INFO] =============================================
-[2026-08-21 19:40:52] [INFO] Scanner starting.
-[2026-08-21 19:41:08] [INFO] Attempting to attach to PID 7464
-[2026-08-21 19:41:08] [INFO] Located process: cstrike_win64.exe
-[2026-08-21 19:41:08] [INFO] Successfully attached to cstrike_win64.exe (PID 7464)
-[2026-08-21 19:41:08] [INFO] Process handle: 0xb0
-[2026-08-21 19:41:08] [INFO] Starting initial memory scan...
-[2026-08-21 19:41:58] [INFO] Initial scan complete. Regions=5408, readable=3157, failed=0, candidates=256353644
+
